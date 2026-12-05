@@ -24,59 +24,60 @@ Network Manager is the standard Linux background service (daemon) that detects, 
 | Last Updated      |               |   
  
 
-| Dependencies                   | Make Dependencies      | Optional Dependencies | Check Dependencies  | Required By  | 
-|--------------------------------|------------------------|-----------------------| --------------------| -------------|
-| audit                          |  audit                 | bluez                 | libx11              | capnet-assist|
-| bash                           |  bash                  | dhcpcd                | python-dbus         | cosmic-settings
-             |
-| curl                           |  bpf                   | dnsmasq               |                     | libkylin-nm-base
-             |
-| glib2                          |  clang                 | firewalld             |                     | network-manager-applet
-             |
-| glibc                          |  curl                  | iptables              |                     | networkmanager-dmenu
-             |
-| iproute2                       |  dhcpcd                | iwd                   |                     | networkmanager-qt
-             |
-| jansson                        |  dnsmasq               | libnvme               |                     | nm-cloud-setup
-             |
-| libbpf                         |  git                   | modemmanager          |                     | nmstate             |
-| libgcc                         |  glib2                 | nftables              |                     | switchboard-plug-network
-             |
-| libmm-glib                     |  glibc                 | openresolv            |                     | tlp-rdw
-             |
-| libndp                         |  glib2-devel           | pacrunner             |                     | wingpanel-indicator-network 
-             |
-| libnewt                        |  gobject-introspection | polkit                |                     |              |
-| libnm                          |  gtk-doc               | ppp                   |                     |              |
-| libpsl                         |  iproute2              |                       |                     |              |
-| libteam                        |  iptables              |                       |                     |              |
-| mobile-broadband-provider-info |  iwd                   |                       |                     |              |
-| nspr                           |  jansson               |                       |                     |              |
-| nss                            |  libbpf                |                       |                     |              |
-| readline                       |  libgcc                |                       |                     |              |
-| slang                          |  libmm-glib            |                       |                     |              |
-| systemd-libs                   |  libndp                |                       |                     |              |
-| wpa_supplicant                 |  libnewt               |                       |                     |              |
-|                                |  libnvme               |                       |                     |              |
-|                                |  libpsl                |                       |                     |              |
-|                                |  libteam               |                       |                     |              |
-|                                |  meson                 |                       |                     |              |
-|                                |  modemmanager          |                       |                     |              |
-|                                |  nftables              |                       |                     |              |
-|                                |  nspr                  |                       |                     |              |
-|                                |  nss                   |                       |                     |              |
-|                                |  openresolv            |                       |                     |              |
-|                                |  pacrunner             |                       |                     |              |
-|                                |  perl-yaml             |                       |                     |              |
-|                                |  polkit                |                       |                     |              |
-|                                |  ppp                   |                       |                     |              |
-|                                |  python-gobject        |                       |                     |              |
-|                                |  readline              |                       |                     |              |
-|                                |  slang                 |                       |                     |              |
-|                                |  systemd               |                       |                     |              |
-|                                |  systemd-libs          |                       |                     |              |
-|                                |  vala                  |                       |                     |              |
-|                                |  wpa_supplicant        |                       |                     |              |
+| Dependencies                   | Make Dependencies     | Optional Dependencies | Check Dependencies | Required By                 |
+| ------------------------------ | --------------------- | --------------------- | ------------------ | --------------------------- |
+| audit                          | audit                 | bluez                 | libx11             | capnet-assist               |
+| bash                           | bash                  | dhcpcd                | python-dbus        | cosmic-settings             |
+|  |
+| curl                           | bpf                   | dnsmasq               |                    | libkylin-nm-base            |
+|  |
+| glib2                          | clang                 | firewalld             |                    | network-manager-applet      |
+|  |
+| glibc                          | curl                  | iptables              |                    | networkmanager-dmenu        |
+|  |
+| iproute2                       | dhcpcd                | iwd                   |                    | networkmanager-qt           |
+|  |
+| jansson                        | dnsmasq               | libnvme               |                    | nm-cloud-setup              |
+|  |
+| libbpf                         | git                   | modemmanager          |                    | nmstate                     |
+| libgcc                         | glib2                 | nftables              |                    | switchboard-plug-network    |
+|  |
+| libmm-glib                     | glibc                 | openresolv            |                    | tlp-rdw                     |
+|  |
+| libndp                         | glib2-devel           | pacrunner             |                    | wingpanel-indicator-network |
+|  |
+| libnewt                        | gobject-introspection | polkit                |                    |                             |
+| libnm                          | gtk-doc               | ppp                   |                    |                             |
+| libpsl                         | iproute2              |                       |                    |                             |
+| libteam                        | iptables              |                       |                    |                             |
+| mobile-broadband-provider-info | iwd                   |                       |                    |                             |
+| nspr                           | jansson               |                       |                    |                             |
+| nss                            | libbpf                |                       |                    |                             |
+| readline                       | libgcc                |                       |                    |                             |
+| slang                          | libmm-glib            |                       |                    |                             |
+| systemd-libs                   | libndp                |                       |                    |                             |
+| wpa_supplicant                 | libnewt               |                       |                    |                             |
+|                                | libnvme               |                       |                    |                             |
+|                                | libpsl                |                       |                    |                             |
+|                                | libteam               |                       |                    |                             |
+|                                | meson                 |                       |                    |                             |
+|                                | modemmanager          |                       |                    |                             |
+|                                | nftables              |                       |                    |                             |
+|                                | nspr                  |                       |                    |                             |
+|                                | nss                   |                       |                    |                             |
+|                                | openresolv            |                       |                    |                             |
+|                                | pacrunner             |                       |                    |                             |
+|                                | perl-yaml             |                       |                    |                             |
+|                                | polkit                |                       |                    |                             |
+|                                | ppp                   |                       |                    |                             |
+|                                | python-gobject        |                       |                    |                             |
+|                                | readline              |                       |                    |                             |
+|                                | slang                 |                       |                    |                             |
+|                                | systemd               |                       |                    |                             |
+|                                | systemd-libs          |                       |                    |                             |
+|                                | vala                  |                       |                    |                             |
+|                                | wpa_supplicant        |                       |                    |                             |
+
 
 
 # Actions
