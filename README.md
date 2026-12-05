@@ -6,7 +6,7 @@
 
 Network Manager is the standard Linux background service (daemon) that detects, configures, and maintains network connections automatically or manually.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/networkmanager )
 
 # Metadata
 
